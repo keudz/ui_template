@@ -1,0 +1,470 @@
+body{
+    font-family:  'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    padding-top:136px ;
+
+}
+a{
+    text-decoration: none;
+    color:#333;
+}
+
+ 
+
+/* Phần search-bar */
+.search_bar{
+    display: flex;
+   background-color: #ff0000;
+   text-align: center;
+   border-radius: 10px;
+   position: fixed;
+   width: 100%;
+   top:0;
+   z-index: 1000;
+}
+
+.logo-container {
+    /* Thiết lập kích thước chữ lớn và đậm */
+    font-size: 40px; /* Kích thước chữ lớn */
+    font-weight: 900; /* Rất đậm */
+    letter-spacing: -2px; /* Giảm khoảng cách giữa các chữ cái */
+    text-transform: uppercase; /* Viết hoa tất cả */
+    color: aliceblue;
+    height: 70px;
+    display: flex;
+}
+
+.logo{
+    margin-top: 10px;
+    font-size: 50px;
+
+}
+
+
+
+.search_bar form input{
+    height: 30px;
+    width:300px;
+    margin-left: 250px;
+    border-radius: 20px;
+    margin-top: 15px;
+    flex-grow: 1;
+    border :none;
+    background-color: rgb(244, 244, 244);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+.search_bar form button{
+    background-color:rgb(244, 244, 244);
+    color: rgba(5, 5, 5, 0.678);
+    height: 30px;
+    width: 30px;
+    font-size: 20px;
+    border-radius: 20px;
+   border: none;
+    position: absolute;
+    margin-top: 17px;
+    margin-left: -42px;
+    
+}
+
+
+
+.search_bar #icon_sginin{
+    margin-left: 100px;
+    margin-top: 20px;
+    color: aliceblue;
+    font-size: 40px;
+    text-decoration: none;
+    text-align: centers;
+}
+
+.search_bar #icon_sginin p{
+    font-size: 17px;
+    margin-top: 20px;
+   color: aliceblue;
+   margin-top: 0px;
+}
+
+.search_bar #icon_cart{
+     color: aliceblue;
+    font-size: 40px;
+    text-decoration: none;
+    margin-left: 200px;
+    margin-top: 20px;
+    font-size: 40px;
+}
+.search_bar #icon_cart p{
+    font-size: 17px;
+    margin-top: 0px
+}
+
+
+
+/*thanh công cụ*/
+/* thanh bar */
+
+.menu_bar {
+    background-color: rgb(237, 235, 231);
+    height:40px;
+    width: 100%;
+    display: flex;
+    border-radius: 10px;
+    position:fixed;
+    top:100px;
+    z-index: 999;
+}
+
+.menu_bar .custom-select-menu .select-header{
+    background-color:rgb(237, 235, 231);
+    border: none;
+    height: 32px;
+}
+
+.menu_bar button  span{
+    margin-left: 5px;
+}
+
+/* 1. Thiết lập container chính */
+.custom-select-menu {
+    position: relative; /* Rất quan trọng để định vị menu thả xuống */
+    display: inline-block;
+}
+
+
+
+/* 2. Tạo kiểu dáng cho nút có icon */
+.select-header {
+    background-color: #f1f1f1;
+    color: #333;
+    padding: 10px 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: none;
+    /* Thêm các định dạng khác cho nút của bạn */
+}
+
+.select-header i {
+    margin-right: 8px; /* Khoảng cách giữa icon và chữ */
+
+}
+
+
+/* 3. ẨN DANH SÁCH BAN ĐẦU */
+.select-options {
+    display: none; /* Mặc định: Ẩn danh sách */
+    position: absolute;
+    top: 100%; /* Đặt menu ngay dưới nút */
+    left: 0;
+    background-color: #fff;
+    min-width: 180px;
+    border: 1px solid #ddd;
+    z-index: 10; /* Đảm bảo menu hiển thị trên các nội dung khác */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* 4. HIỂN THỊ DANH SÁCH KHI CÓ CLASS 'show-list' */
+.select-options.show-list {
+    display: block; /* Khi JavaScript thêm class này, danh sách sẽ hiện ra */
+
+}
+
+
+
+/* 5. Tạo kiểu dáng cho từng mục trong danh sách */
+.select-options a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.select-options a:hover {
+    background-color: #eee;
+
+}
+
+
+
+/* tin tức */
+.TinTuc button{
+    margin-left: 900px;
+    margin-top: 3px;
+    height:35px;
+    background-color: rgb(237, 235, 231);
+    border: none;
+}
+
+.TinTuc p{
+    margin-top: 0px;
+
+}
+
+/* Ho Tro */
+
+.HoTro button{
+     height:35px;
+    background-color: rgb(237, 235, 231);
+    border: none;
+    margin-top: 3px;
+    margin-left: 40px;
+}
+
+.HoTro p{
+    margin-top: 0px;
+}
+
+
+
+/* banner */
+
+
+
+.banner{
+    height: 300px;
+    position: static;
+    height: 400px;
+    display: flex;
+    gap: 5px;
+
+    
+ 
+
+}
+
+.banner .main_banner img{
+    height: 400px;
+    width: 890px;
+    background-size: 100%;
+    background-repeat:no-repeat
+
+   
+
+}
+.banner .remain_banner{
+   
+    width: 200px;
+
+}
+.remain_banner div img{
+    height: 130px;
+    width: 355px;
+}
+
+/* bar_decoreate */
+.bar_decorate{
+   
+     background-color: #ff0000;
+     height: 70px;
+     width: 200px;
+     margin-top: 10px;
+     width: 100%;
+     color: #eee;
+     display: flex;
+     border-radius: 5px;
+
+}
+.bar_decorate p{
+    margin-top:20px;
+    font-size: 24px;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-left: 30px;
+
+}
+
+/* list items */
+
+
+
+.items {
+    height: 900px; /* Chiều cao */
+    width: 100%; /* Chiều rộng */
+  display: flex;
+  margin-top: 10px;
+  gap: 5px;
+  background-color: #f7f4f4;
+  flex-direction: column;
+}
+
+.items img{
+    height: 200px;
+    width: 300px;
+    border-radius: 10px;
+
+}
+/* row_one */
+.items .row_one{
+   
+    flex-direction: row;
+    display: flex;
+    height: px;
+    width: 100%;
+    gap: 10px;
+    margin-left: 5px;
+    
+}
+.items .row_one div{
+    
+    width: 300px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 400px;
+    
+
+}
+.items .row_one div p{
+margin-left: 5px;
+}
+
+.items .row_one div small{
+    margin-top: -12px;
+    margin-left: 10px;
+}
+.giacu{
+    margin-left: 10px;
+    text-decoration:line-through;
+    color: #6d6a6a;
+}
+.gia{
+    color: #ff0000;
+    font-weight:bold;
+    font-size: larger;
+    margin-top: 10px;
+}
+
+.row_one button{
+    width: 150px;
+    height: 50px;
+    border-radius: 20px;
+    margin-left: 60px;
+    background-color: #fff;
+    color: #ff0000;
+    font-weight:bold;
+    font-size: larger;
+    border: 1px red solid;
+
+
+}
+.row_one button:hover{
+ background-color: #1ac17c;
+}
+
+.row_one div:hover{
+    border-radius: 10px;
+    border: 1px red solid;
+    background-color: #ddd;
+}
+/* row_two */
+.row_two{
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+    margin-left: 15px;
+    height: 420px;
+}
+.row_two div{
+    border-radius: 10px;
+    
+    width: 300px;
+    background-color: #fff;
+}
+.row_two button{
+    width: 150px;
+    height: 50px;
+    border-radius: 20px;
+    margin-left: 60px;
+    background-color: #fff;
+    color: #ff0000;
+    font-weight:bold;
+    font-size: larger;
+    border: 1px red solid;
+
+
+}
+.row_two button:hover{
+ background-color: #1ac17c;
+}
+
+.items .row_two div p{
+margin-left: 5px;
+}
+
+.items .row_two div small{
+    margin-top: -12px;
+    margin-left: 10px;
+}
+.row_two div:hover{
+    border-radius: 10px;
+    border: 1px red solid;
+    background-color: #ddd;
+}
+
+/* footer */
+/* introdution */
+.footer{
+    background-color: #272525f7;
+    height: 300px;
+    margin-top: -9px;
+    flex-direction: row;
+    display: flex;
+    gap:70px;
+}
+.introdution{
+  
+    width: 180px ;
+    height: auto;
+    margin-left: 10px;
+    font-size:small;
+    color: #fff;
+}
+h5{
+    color: #a9a5a5;
+    
+}
+
+
+.footer .publicter{
+    width: 200px;
+     font-size:small;
+     color: white;
+}
+
+
+
+.footer .addrest{
+    width: 300px;
+    font-size: small;
+    color: white;
+}
+.footer .addrest h5{
+    margin-left: 120px;
+}
+.footer .service{
+    color:white;
+    font-size: small;
+}
+
+.footer img{
+    height: 50px;
+}
+.service img {
+    position: absolute;
+    top: 1620px;
+    right: 221px;
+    height: 70px;
+}
+
+
+
+
+
+
+

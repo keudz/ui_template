@@ -1,0 +1,120 @@
+/* Tổng thể */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f8f8;
+}
+
+/* Header */
+.header {
+  background-color: #e60000;
+  padding: 18px 40px;
+  color: white;
+  font-weight: bold;
+  font-size: 32px;
+  text-align: left;
+}
+
+/* Logo */
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Khung đăng nhập */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+}
+
+.login-box {
+  background-color: white;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 380px;
+  text-align: center;
+}
+
+.login-box h2 {
+  color: #e60000;
+  margin-bottom: 25px;
+}
+
+/* Nhóm input */
+.input-group {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  font-size: 15px;
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #e60000;
+}
+
+/* Nút đăng nhập */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #e60000;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #cc0000;
+}
+
+/* Liên kết */
+.link-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.link-text a {
+  color: #e60000;
+  text-decoration: none;
+}
+
+.link-text a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #fff;
+  font-size: 13px;
+  color: #666;
+}
+/* --- Giữ nguyên toàn bộ CSS ở trên --- */
+
+/* Thêm phần dưới để hiển thị lỗi */
+.error-message {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}

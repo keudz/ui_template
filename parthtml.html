@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="stylesheet" href="partcss.css">
+    <title>VinMart Clone - Siêu Thị Online (Đơn vị PX)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .toast-message {
+    position: fixed;
+    top: 20px;
+    right: -250px;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    font-size: 16px;
+    opacity: 0;
+    transition: all 0.4s ease;
+    z-index: 9999;
+}
+
+.toast-message.show {
+    right: 20px;
+    opacity: 1;
+}
+
+    </style>
+</head>
+<body>
+    <header  class = "search_bar">
+        
+        <div class="logo-container">
+       <span class ="logo">UTCMART</span>
+    </div>
+    <form>
+        <input type="text" placeholder="  Nhập loại sản phẩm ,tên sản phẩm">
+        <button type="submit" class="search-button">
+        <i class="fas fa-search"></i>
+    </button>
+    </form>
+    
+    <a href="anh/mememeo.png" class="cart-icon-link" id = "icon_cart">
+        <i class="fas fa-shopping-cart"></i><p>Giỏ Hàng</p>
+    </a>
+
+    <a href="login/parthtml.html" class="login-icon-link" id = "icon_sginin">
+        <i class="fas fa-user-circle"></i><p>Đăng Nhập</p>
+    </a>
+    
+   
+    </header>
+
+     <header class ="menu_bar">
+    <div class="custom-select-menu"> 
+
+        <button class="select-header">
+            <i class="fas fa-bars"></i> 
+            <span>Danh mục sản phẩm</span>
+        </button>
+
+        <div class="select-options">
+            <a href="chi_tiet_sp/giay_dep.html" class="list-item" data-value="1">Giày Dép</a>
+            <a href="chi_tiet_sp/quan_ao.html" class="list-item" data-value="2">Quần Áo</a>
+            <a href="chi_tiet_sp/do_dien_tu.html" class="list-item" data-value="3">Đồ Điện Tử</a>
+            <a href="chi_tiet_sp/do_gia_dung.html" class="list-item" data-value="4">Đồ Gia Dụng</a>
+            <a href="#" class="list-item" data-value="5">Đồ Uống</a>
+            <a href="#" class="list-item" data-value="6">Đồ Ăn</a>
+            <a href="#" class="list-item" data-value="7">Đồ Thể Thao</a>
+            <a href="#" class="list-item" data-value="8">Văn Phòng Phẩm</a>
+        </div>
+    </div>
+
+    <a href="tin_tuc/parthtml.html" class = "TinTuc">
+        <button >
+        <i class="fas fa-envelope"></i><p>Tin Tức</p>
+        </button>
+    </a>
+
+    <a href = "ho_tro_nguoi_dung/parthtml.html" class ="HoTro">
+        <button>
+            <i class="fas fa-comments"></i><p>Hỗ trợ</p>
+        </button>
+    </a>
+</header>
+
+<section class ="banner">
+    <div class ="main_banner"><img src ="anh/main_banner.png"></div>
+    <div class = "remain_banner">
+        <div ><img src = "anh/remain1.png"></div>
+        <div ><img src = "anh/remain2.png"></div>
+        <div ><img src = "anh/remain4.png"></div>
+    </div>
+</section>
+<div class = "bar_decorate"><p>Những sản phẩm  nổi bật</p></div>
+
+<div class = "items">
+    <div  class= "row_one">
+        <a href="z7134472630565_eb9853200b9ca1a86e3900a4ab36823f.jpg">
+            <div><a href="quanao.html/quanao2.html">
+                    <img src ="anh/z7134472630565_eb9853200b9ca1a86e3900a4ab36823f.jpg">
+                    <p>Áo Thun Nam Basic UTC - Cotton 100% Thoáng Mát</p>
+                    <small>bộ</small>
+                    <p class ="gia">300.000<sub>₫</sub><small class = "giacu">250.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+        </a>
+                
+                <div>
+                     <a href="quanao.html/quanao3.html">
+                    <img src = "anh/z7134472681148_6f3ce24620673f5b4e3fcbf35fa4e655.jpg">
+                    <p>Set Áo Cổ Nơ Cách Điệu Và Quần Short Lưng Cao Thanh Lịch</p>
+                    <small>bộ</small>
+                    <p class ="gia">350.000<sub>₫</sub><small class = "giacu">290.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+                <div>
+                     <a href="quanao.html/quanao4.html">
+                    <img src ="anh/z7134472722360_b04ed4f52a92dbb440bda8d85f14bb95.jpg">
+                    <p>QUẦN ÁO THỂ THAO NAM BỘ HÈ CHO NAM NỮ IN CHỮ ĐỎ CẶP ĐÔI 2024</p>
+                    <small>bộ</small>
+                    <p class ="gia">500.000<sub>₫</sub><small class = "giacu">250.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+                <div> <a href="quanao.html/quanao5.html">
+                    <img src ="anh/z7134472753108_c6e3638ebb95b29d3ef5ea571aad4d6a.jpg">
+                    <p>Bộ Đồ, Sport ALL, Tập Thể Dục Chạy Bộ Tập Gym, Bền, Mát mẻ đủ size 30-90kg</p>
+                    <small>bộ</small>
+                    <p class ="gia">900.000<sub>₫</sub><small class = "giacu">250.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+    </div>
+      
+    <div class ="row_two">
+                <div> <a href="dien.html/dien3.html">
+                    <img src ="anh/z7134473066325_cfb0cec1e4331f08c4ef23eb54fa361f.jpg">
+                    <p>Đồng Hồ Đo Điện Áp Không dây Đo chuẩn 100%</p>
+                    <small>bộ</small>
+                    <p class ="gia">3000.000<sub>₫</sub><small class = "giacu">20050.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+                <div> <a href="dadung.html/dadung2.html">
+                    <img src ="anh/z7134473619663_76ca72a3426819783371e492b72d723a.jpg">
+                    <p>Máy Xay Thịt Đăng Cấp Vũ Trụ Xay Thịt Như Xay Xinh Tố</p>
+                    <small>bộ</small>
+                    <p class ="gia">600.000<sub>₫</sub><small class = "giacu">2550.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+                <div> <a href="dadung.html/dadung6.html">
+                    <img src ="anh/z7134473748508_629ca20705ecb371e481ad621173a1c6.jpg">
+                    <p>Bộ Giao Gọt Hoa Quả Đa Năng Cắt Được Mọi Thứ Ngoài Tình Cảm VS NYC</p>
+                    <small>bộ</small>
+                    <p class ="gia">400.000<sub>₫</sub><small class = "giacu">850.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>
+                <div><a href="dadung.html/dadung4.html">
+                    <img src ="anh/z7134473667556_91adb8b4f0f31c96ecbc289ee6cd95fe.jpg">
+                    <p>Kệ Để Đồ INOX-304 Chống Rỉ Sét Tiện Nghi</p>
+                    <small>bộ</small>
+                    <p class ="gia">700.000<sub>₫</sub><small class = "giacu">950.000<sub>₫</sub></small></p>
+                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                </div>     
+    </div>
+</div>
+ 
+
+<section class ="footer">
+     <div class ="introdution">
+        <h1>UTCMART  </h1>
+            <p>Công Ty Cổ Phần Dịch Vụ Thương Mại Tổng Hợp WinCommerce
+               <br>
+              <br> Mã số doanh nghiệp: 0104918404 Đăng ký lần đầu 
+              ngày 20 tháng 09 năm 2010, đăng ký thay đổi lần thứ
+               48, ngày 30 tháng 06 năm 2023</p>
+               <div>
+                <img src ="anh/Screenshot 2025-10-20 163017.png">
+               </div>
+     </div>   
+    <div class ="publicter">
+        <h5>Nhà sản xuất</h5>
+  
+         Thế Đạt<br>
+        Trọng Sang<br>
+         Văn Nghĩa<br>
+        Danh Gia Hoàng<br>
+        Nguyễn hoàng
+        
+    </div>
+    <div class = "addrest">
+        <h5> Địa chỉ</h5>
+        <p>Trụ sở chính:Công Ty Cổ Phần Dịch Vụ Thương Mại Tổng Hợp WinCommerce 
+Số 23 Lê Duẩn, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh, Việt Nam
+</p>
+          <p>
+          Địa chỉ giao dịch Hà Nội:
+Công Ty Cổ Phần Dịch Vụ Thương Mại Tổng Hợp WinCommerce
+
+Tầng 6, Toà nhà trung tâm Quốc tế, số 17 Ngô Quyền, Phường Tràng Tiền, Quận Hoàn Kiếm, Thành Phố Hà Nội
+          </p>
+          
+          <p>
+          Địa chỉ giao dịch Tp.HCM:
+Công Ty Cổ Phần Dịch Vụ Thương Mại Tổng Hợp WinCommerce
+
+Tầng 12, Tòa nhà Mplaza SaiGon, số 39 Lê Duẩn, Phường Bến Nghé, Quận 1, TP Hồ Chí Minh, Việt Nam
+          </p>
+    </div>
+
+    <div class ="service">
+      <h5>Chăm sóc khách hàng </h5>
+      Mua online:0123456789
+      <br>
+      Email:Nhom6dzkhoaito@gmail.com
+      <img src ="anh/Screenshot 2025-10-20 163952.png">
+    </div>
+
+    </section>
+
+<script src="javascript/menu.js"></script>
+<script>
+    // Chờ trang tải xong
+    document.addEventListener("DOMContentLoaded", function () {
+        // Lấy tất cả nút "Thêm vào giỏ hàng"
+        const buttons = document.querySelectorAll(".items button[type='submit']");
+
+        buttons.forEach(button => {
+            button.addEventListener("click", function (event) {
+                event.preventDefault(); // Ngăn không cho load lại trang
+                
+                // Tạo thông báo
+                const toast = document.createElement("div");
+                toast.classList.add("toast-message");
+                toast.textContent = "✅ Đã thêm vào giỏ hàng!";
+                
+                // Thêm vào body
+                document.body.appendChild(toast);
+                
+                // Hiện ra (thêm hiệu ứng fade)
+                setTimeout(() => toast.classList.add("show"), 100);
+                
+                // Sau 2 giây ẩn và xóa
+                setTimeout(() => {
+                    toast.classList.remove("show");
+                    setTimeout(() => toast.remove(), 300);
+                }, 2000);
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
+
+    
+    
+   

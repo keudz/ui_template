@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng Nhập - UTCMART</title>
+  <link rel="stylesheet" href="partcss.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <span class="logo">UTCMART</span>
+  </header>
+
+  <main class="login-container">
+    <div class="login-box">
+      <h2>Đăng Nhập</h2>
+      <form id="loginForm" onsubmit="return isValid(event)">
+        <div class="input-group">
+          <label for="email"><i class="fa-solid fa-envelope"></i> Email</label>
+          <input type="text" id="email" placeholder="Nhập email của bạn">
+        </div>
+
+        <div class="input-group">
+          <label for="password"><i class="fa-solid fa-lock"></i> Mật khẩu</label>
+          <input type="password" id="password" placeholder="Nhập mật khẩu">
+        </div>
+
+        <button type="submit" class="login-btn">Đăng Nhập</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 UTCMART - Siêu thị trực tuyến hàng đầu Việt Nam</p>
+  </footer>
+
+  <script src="partjs.js"></script>
+</body>
+</html>
