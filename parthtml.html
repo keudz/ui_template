@@ -104,7 +104,7 @@
                     <p>Áo Thun Nam Basic UTC - Cotton 100% Thoáng Mát</p>
                     <small>bộ</small>
                     <p class ="gia">300.000<sub>₫</sub><small class = "giacu">250.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
         </a>
                 
@@ -114,7 +114,7 @@
                     <p>Set Áo Cổ Nơ Cách Điệu Và Quần Short Lưng Cao Thanh Lịch</p>
                     <small>bộ</small>
                     <p class ="gia">350.000<sub>₫</sub><small class = "giacu">290.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
                 <div>
                      <a href="quanao.html/quanao4.html">
@@ -122,14 +122,14 @@
                     <p>QUẦN ÁO THỂ THAO NAM BỘ HÈ CHO NAM NỮ IN CHỮ ĐỎ CẶP ĐÔI 2024</p>
                     <small>bộ</small>
                     <p class ="gia">500.000<sub>₫</sub><small class = "giacu">250.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
                 <div> <a href="quanao.html/quanao5.html">
                     <img src ="anh/z7134472753108_c6e3638ebb95b29d3ef5ea571aad4d6a.jpg">
                     <p>Bộ Đồ, Sport ALL, Tập Thể Dục Chạy Bộ Tập Gym, Bền, Mát mẻ đủ size 30-90kg</p>
                     <small>bộ</small>
                     <p class ="gia">900.000<sub>₫</sub><small class = "giacu">250.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
     </div>
       
@@ -139,28 +139,28 @@
                     <p>Đồng Hồ Đo Điện Áp Không dây Đo chuẩn 100%</p>
                     <small>bộ</small>
                     <p class ="gia">3000.000<sub>₫</sub><small class = "giacu">20050.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
                 <div> <a href="dadung.html/dadung2.html">
                     <img src ="anh/z7134473619663_76ca72a3426819783371e492b72d723a.jpg">
                     <p>Máy Xay Thịt Đăng Cấp Vũ Trụ Xay Thịt Như Xay Xinh Tố</p>
                     <small>bộ</small>
                     <p class ="gia">600.000<sub>₫</sub><small class = "giacu">2550.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
                 <div> <a href="dadung.html/dadung6.html">
                     <img src ="anh/z7134473748508_629ca20705ecb371e481ad621173a1c6.jpg">
                     <p>Bộ Giao Gọt Hoa Quả Đa Năng Cắt Được Mọi Thứ Ngoài Tình Cảm VS NYC</p>
                     <small>bộ</small>
                     <p class ="gia">400.000<sub>₫</sub><small class = "giacu">850.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>
                 <div><a href="dadung.html/dadung4.html">
                     <img src ="anh/z7134473667556_91adb8b4f0f31c96ecbc289ee6cd95fe.jpg">
                     <p>Kệ Để Đồ INOX-304 Chống Rỉ Sét Tiện Nghi</p>
                     <small>bộ</small>
                     <p class ="gia">700.000<sub>₫</sub><small class = "giacu">950.000<sub>₫</sub></small></p>
-                    <button type="submit">Thêm vào giỏ hàng</button></a>
+                    <a href="#" class="add-to-cart">Thêm vào giỏ hàng</a></a>
                 </div>     
     </div>
 </div>
@@ -222,12 +222,12 @@ Tầng 12, Tòa nhà Mplaza SaiGon, số 39 Lê Duẩn, Phường Bến Nghé, Q
 <script>
     // Chờ trang tải xong
     document.addEventListener("DOMContentLoaded", function () {
-        // Lấy tất cả nút "Thêm vào giỏ hàng"
-        const buttons = document.querySelectorAll(".items button[type='submit']");
+        // Lấy tất cả liên kết "Thêm vào giỏ hàng"
+        const addLinks = document.querySelectorAll(".items .add-to-cart");
 
-        buttons.forEach(button => {
-            button.addEventListener("click", function (event) {
-                event.preventDefault(); // Ngăn không cho load lại trang
+        addLinks.forEach(link => {
+            link.addEventListener("click", function (event) {
+                event.preventDefault(); // Ngăn không chuyển trang
                 
                 // Tạo thông báo
                 const toast = document.createElement("div");
